@@ -19,12 +19,12 @@
   },
   "iglstudios": {
     "android": {
-      "version": "4.0.1",
-      "versionCode": 3,
-      "runtimeVersion": "4.0.1",
+      "version": "4.0.2",
+      "versionCode": 4,
+      "runtimeVersion": "4.0.2",
       "minVersionCode": 1,
-      "fingerprint": "014ab33c09894a776a88190105cf825b4c14b42d",
-      "url": "https://github.com/appiglservice/iglstudios-releases/releases/download/iglstudios-v4.0.1/IGLStudios.apk"
+      "fingerprint": "d1e84a7465343d7d72e965cdf94e4d320062cfcf",
+      "url": "https://github.com/appiglservice/iglstudios-releases/releases/download/iglstudios-v4.0.2/IGLStudios.apk"
     }
   },
   "admin": {
