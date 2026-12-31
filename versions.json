@@ -1,12 +1,12 @@
 {
   "erp": {
     "android": {
-      "version": "4.0.5",
-      "versionCode": 7,
-      "runtimeVersion": "4.0.5",
+      "version": "4.1.0",
+      "versionCode": 8,
+      "runtimeVersion": "4.1.0",
       "minVersionCode": 1,
-      "fingerprint": "44e0223c1873032e4cc814b834bcebd9853f4912",
-      "url": "https://github.com/appiglservice/iglstudios-releases/releases/download/erp-v4.0.5/IGLStudios-ERP.apk"
+      "fingerprint": "12f9fcb5221438d568d3c86bdfed428469cb9435",
+      "url": "https://github.com/appiglservice/iglstudios-releases/releases/download/erp-v4.1.0/IGLStudios-ERP.apk"
     },
     "windows": {
       "version": "1.0.1",
