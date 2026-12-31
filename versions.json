@@ -29,12 +29,12 @@
   },
   "admin": {
     "android": {
-      "version": "4.0.5",
-      "versionCode": 5,
-      "runtimeVersion": "4.0.5",
+      "version": "4.1.0",
+      "versionCode": 6,
+      "runtimeVersion": "4.1.0",
       "minVersionCode": 1,
-      "fingerprint": "542601b124b8f3d6537759b280cecbef092b89b4",
-      "url": "https://github.com/appiglservice/iglstudios-releases/releases/download/admin-v4.0.5/IGLStudios-Admin.apk"
+      "fingerprint": "6939bc030c105c8f0b7778e5d3f04090ddf3c37a",
+      "url": "https://github.com/appiglservice/iglstudios-releases/releases/download/admin-v4.1.0/IGLStudios-Admin.apk"
     }
   }
 }
